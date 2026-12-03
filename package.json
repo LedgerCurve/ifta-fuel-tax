@@ -1,0 +1,12 @@
+{
+  "name": "ifta-fuel-tax",
+  "version": "1.0.0",
+  "description": "IFTA quarterly fuel tax arithmetic in plain JavaScript: fleet MPG, taxable gallons, tax due, credits, surcharges and net by jurisdiction.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["ifta", "fuel-tax", "trucking", "owner-operator", "tax-calculator"],
+  "homepage": "https://ledgercurve.github.io/ifta-calculator/",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
